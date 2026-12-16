@@ -1,2 +1,2 @@
 #!/bin/bash
-ping -c 1 google.com
+ping -n 1 google.com
